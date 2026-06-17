@@ -1,0 +1,4 @@
+assignment_group,participants,conversions,conversion_rate,lift_vs_control_pp,ci_low,ci_high
+control,3450,268,7.77,0.0,6.92,8.71
+treatment_a,3357,372,11.08,3.31,10.06,12.19
+treatment_b,3193,390,12.21,4.45,11.12,13.4

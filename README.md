@@ -42,6 +42,18 @@ Participants were randomly assigned to one of three groups:
 - Treatment B had the highest observed conversion rate, but it did not significantly outperform Treatment A.
 - Segment analysis showed that treatment effects varied by age group.
 
+## Visual Results
+
+### Conversion Rate by Experiment Group
+
+![Conversion Rate by Experiment Group](outputs/charts/conversion_rate_by_group.png)
+
+### Conversion Rate by Age Group and Experiment Group
+
+![Conversion Rate by Age Group and Experiment Group](outputs/charts/conversion_rate_by_age_group.png)
+
+Treatment B had the highest conversion rate across all age groups, but the size of the lift varied by segment. Treatment A performed similarly to Treatment B among the 30–44 group, which suggests that the shorter message may be sufficient for some audiences.
+
 ## Statistical Results
 
 | Comparison | Result | Interpretation |

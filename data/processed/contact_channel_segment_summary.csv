@@ -1,0 +1,10 @@
+contact_channel,assignment_group,participants,conversions,conversion_rate
+SMS,control,1623,124,7.640172520024646
+SMS,treatment_a,1516,179,11.807387862796833
+SMS,treatment_b,1424,151,10.603932584269662
+email,control,1163,96,8.25451418744626
+email,treatment_a,1182,120,10.152284263959391
+email,treatment_b,1135,148,13.039647577092511
+phone,control,664,48,7.228915662650602
+phone,treatment_a,659,73,11.077389984825494
+phone,treatment_b,634,91,14.353312302839116

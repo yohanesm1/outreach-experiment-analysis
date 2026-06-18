@@ -1,10 +1,10 @@
 # Outreach Experiment Analysis
 
-## Summary
+## Executive Summary
 
-This project analyzes a synthetic outreach A/B test to evaluate whether two message strategies improved conversion compared with a control group.
+This project analyzes a synthetic outreach A/B test to determine whether two message strategies improved conversion compared with a control group.
 
-The project demonstrates experiment design, Python analysis, SQL analysis, statistical testing, segment analysis, visualization, and stakeholder recommendations.
+Both Treatment A and Treatment B significantly improved conversion compared with control. Treatment B had the highest observed conversion rate, but it did not significantly outperform Treatment A. Based on the results, I recommend using Treatment A as the default strategy when cost or operational complexity matters, while reserving Treatment B for high-priority audiences or follow-up campaigns.
 
 ## Research Question
 

@@ -88,3 +88,31 @@ outreach-experiment-analysis/
     generate_synthetic_data.py
   README.md
   requirements.txt
+
+## How to Run This Project
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/outreach-experiment-analysis.git
+cd outreach-experiment-analysis
+
+2. Install dependencies:
+pip install -r requirements.txt
+
+3. Generate the synthetic dataset:
+python src/generate_synthetic_data.py
+
+4. Open the analysis notebook:
+jupyter notebook notebooks/02_experiment_analysis.ipynb
+
+5. Run the notebook cells to reproduce the analysis, charts, SQL outputs, statistical tests, and final findings.
+Also make sure your `requirements.txt` has everything you used:
+
+```txt
+pandas
+numpy
+matplotlib
+jupyter
+statsmodels
+duckdb
